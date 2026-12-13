@@ -1,0 +1,43 @@
+{
+  "locations": [
+    {
+      "id": "dows-lake",
+      "name": "Dow's Lake",
+      "description": "Southern end of the skateway near Dow's Lake Pavilion"
+    },
+    {
+      "id": "fifth-avenue",
+      "name": "Fifth Avenue",
+      "description": "Middle section of the skateway near Fifth Avenue bridge"
+    },
+    {
+      "id": "nac",
+      "name": "NAC",
+      "description": "Northern end near the National Arts Centre"
+    }
+  ],
+  "sensor_ranges": {
+    "ice_thickness_cm": {
+      "min": 20,
+      "max": 45,
+      "description": "How thick the ice is in centimetres"
+    },
+    "surface_temperature_c": {
+      "min": -15,
+      "max": 2,
+      "description": "Temperature right at the ice surface in Celsius"
+    },
+    "snow_accumulation_cm": {
+      "min": 0,
+      "max": 15,
+      "description": "How much snow is sitting on top of the ice in centimetres"
+    },
+    "external_temperature_c": {
+      "min": -20,
+      "max": 5,
+      "description": "Air temperature around the sensor in Celsius"
+    }
+  },
+  "send_interval_seconds": 10,
+  "connection_timeout_seconds": 30
+}
